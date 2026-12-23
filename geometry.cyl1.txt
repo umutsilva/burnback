@@ -1,0 +1,9 @@
+# Solid grain cross-section (z, r)
+point p0  50.00    50.00
+point p1  50.00   100.00
+point p2 200.00   100.00
+point p3 200.00    50.00
+
+polyline grain solid closed p0 p1 p2 p3 
+
+polyline liner inhibitor open p0 p1 p2 p3

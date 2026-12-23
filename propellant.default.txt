@@ -1,0 +1,8 @@
+# Propellant properties
+rho_p = 1720.0
+c_star = 1595.0
+burn_a = 5.603087e-6
+burn_n = 0.49887
+gamma = 1.20
+r_gas_j_kgk = 310.0
+t_flame_k = 3100.0

@@ -1,0 +1,4 @@
+geometry = cyl3
+motor = default
+propellant = default
+solver = default

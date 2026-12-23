@@ -1,0 +1,32 @@
+# Solver, physics, and fidelity settings
+[solver]
+n_voxels = 500000
+axial_stretch = 1.0
+dt_min = 0.01
+dt_max = 0.30
+dt_blowdown = 0.01
+dw_max_m = 1.0e-3
+ignition_pc_fraction = 0.90
+min_free_vol_m3 = 1e-6
+time_eps_s = 1e-9
+substeps_ode = 20
+vol_sub_samples = 4
+cutoff_time_s = 30.0
+cutoff_pc_ratio = 1.02
+cutoff_thrust_n = 100.0
+cutoff_steps = 200
+
+[physics]
+enable_throat_erosion = true
+use_unsteady_pc_ode = true
+use_variable_cf = true
+
+[fidelity]
+sdf_2d_oversample = 4
+sdf_2d_min_pts = 100
+inhibitor_eps_m = 0.25e-3
+envelope_offset_m = 1e-6
+empty_geom_dist_m = 1e3
+wall_skin_tol_factor = 0.20
+envelope_margin_factor = 0.25
+fixed_tol_factor = 0.50

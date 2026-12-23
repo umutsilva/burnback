@@ -1,0 +1,4 @@
+geometry = garez
+motor = default
+propellant = default
+solver = default

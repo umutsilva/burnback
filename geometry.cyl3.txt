@@ -1,0 +1,16 @@
+# Solid grain cross-section (z, r)
+point p0   0.00    50.00
+point p1 150.00    50.00
+point p2 150.00   100.00
+point p3   0.00   100.00
+
+polyline grain solid closed p0 p1 p2 p3 
+
+polyline liner inhibitor open p2 p3
+
+# Motor casing inner contour (z, r) [mm] - gas side, closed
+point c0  -30.00    0.00
+point c1  -30.00  100.00
+point c2  180.00  100.00
+point c3  180.00    0.00
+polyline case casing closed c0 c1 c2 c3

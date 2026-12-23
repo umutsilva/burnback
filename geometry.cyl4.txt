@@ -1,0 +1,8 @@
+# Solid grain cross-section (z, r)
+point p0   0.00    50.00
+point p1 150.00    50.00
+point p2 150.00   100.00
+point p3   0.00   100.00
+
+polyline grain solid closed p0 p1 p2 p3 
+

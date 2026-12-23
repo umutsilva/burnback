@@ -1,0 +1,11 @@
+# Motor and nozzle properties
+throat_radius_m = 25.0e-3
+throat_erosion_ref_m_s = 0.05e-3
+throat_erosion_p_ref_pa = 7e6
+throat_erosion_exp = 0.8
+cf = 1.45
+expansion_ratio = 6.0
+cf_efficiency = 0.96
+# Fallback internal volume, used only when the geometry defines no casing polyline
+chamber_vol_m3 = 0.035
+p_amb_pa = 101300.0
